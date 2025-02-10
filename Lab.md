@@ -113,7 +113,7 @@ df.fillna({"age": df["age"].median(), "fare": df["fare"].median()}, inplace=True
 
 ---
 
-### **📊 Data Visualization**
+### **🏷️ Data Visualization**
 
 Data visualization helps us **see patterns** and **understand trends** in our data. Let's explore different ways to visualize our dataset!
 
