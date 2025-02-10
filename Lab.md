@@ -2,18 +2,18 @@
 
 ## 📌 Table of Contents
 
-1. [🎯 Introduction](#introduction)
-2. [📂 Exploring the Notebooks](#exploring-the-notebooks)
-3. [🔍 Code Explanation](#code-explanation)
-   - [📜 Importing Libraries](#importing-libraries)
-   - [🧹 Loading and Cleaning Data](#loading-and-cleaning-data)
-   - [✅ Data Validation](#data-validation)
-   - [📊 Data Visualization](#data-visualization)
-     - [📊 Histogram: Age Distribution](#histogram-age-distribution)
-     - [📉 Scatter Plot: Fare vs Age (Colored by Survival)](#scatter-plot-fare-vs-age-colored-by-survival)
-     - [📦 Box Plot: Fare Distribution by Passenger Class](#box-plot-fare-distribution-by-passenger-class)
-4. [🎉 Wrapping Up](#wrapping-up)
-5. [🔜 Next Steps](#next-steps)
+1. [🎯 Introduction]
+2. [📂 Exploring the Notebooks]
+3. [🔍 Code Explanation]
+   - [📜 Importing Libraries]
+   - [🧹 Loading and Cleaning Data]
+   - [✅ Data Validation]
+   - [📊 Data Visualization]
+     - [📊 Histogram: Age Distribution]
+     - [📉 Scatter Plot: Fare vs Age (Colored by Survival)]
+     - [📦 Box Plot: Fare Distribution by Passenger Class]
+4. [🎉 Wrapping Up]
+5. [🔜 Next Steps]
 
 
 ---
@@ -33,7 +33,7 @@ Let's dive in! 🚀
 
 ## 2️⃣ 📂 Exploring the Notebooks
 
-### **🔹 Step 1: Open and Run the Provided Notebooks**
+### **🔹 Open and Run the Provided Notebooks**
 
 To get started, open **Jupyter Notebook** and navigate to:
 - `data_exploration.ipynb` 📒 – Your main workbook!
@@ -116,6 +116,7 @@ df.fillna({"age": df["age"].median(), "fare": df["fare"].median()}, inplace=True
 ### **📊 Data Visualization**
 
 Data visualization helps us **see patterns** and **understand trends** in our data. Let's explore different ways to visualize our dataset!
+
 
 #### **📊 Histogram: Age Distribution**
 Histograms show how data is distributed. Here, we plot the **age distribution** of Titanic passengers to see which age groups were most common.
