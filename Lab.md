@@ -131,6 +131,8 @@ plt.show()
 - **edgecolor='black'**: Clearly defines bar edges.
 - **plt.grid()**: Adds a subtle grid for easier interpretation.
 
+---
+
 #### **📉 Scatter Plot: Fare vs Age (Colored by Survival)**
 Scatter plots help us identify relationships between variables. Here, we check if younger or wealthier passengers had better survival chances.
 
@@ -148,6 +150,8 @@ plt.show()
 - **palette='coolwarm'**: Uses cool colors for non-survivors, warm colors for survivors.
 - **alpha=0.7**: Makes points slightly transparent to avoid clutter.
 - **edgecolor='black'**: Ensures better visibility of overlapping points.
+
+---
 
 #### **📦 Box Plot: Fare Distribution by Passenger Class**
 Box plots show data distribution and highlight outliers. This plot compares ticket fares across different classes.
@@ -172,24 +176,8 @@ plt.show()
 - **hue=df["pclass"]**: Colors boxes by passenger class.
 - **plt.grid()**: Adds light horizontal grid lines for readability.
 
-#### **📈 Line Chart: Fare Trend by Age Group**
-Line charts help show **trends over a continuous range**. Let's examine how fares change across different age groups.
-
-```python
-plt.figure(figsize=(8, 5))
-sns.lineplot(x=df["age"], y=df["fare"], marker="o", color='blue')
-plt.xlabel("Age")
-plt.ylabel("Fare")
-plt.title("Fare Trend by Age Group")
-plt.grid(axis='y', linestyle='--', alpha=0.7)
-plt.show()
-```
-
-- **marker='o'**: Marks each data point with a small dot.
-- **plt.grid()**: Enhances readability by adding grid lines.
-- **Observations**: Check if older passengers paid higher fares!
-
 ---
+
 
 # 🎉 Congratulations on Completing Part 1!
 
