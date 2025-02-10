@@ -2,16 +2,15 @@
 
 ## 📌 Table of Contents
 
-1. [🎯 Introduction](#1️⃣-🎯-introduction)  
-2. [📂 Exploring the Notebooks](#2️⃣-📂-exploring-the-notebooks)  
-3. [🔍 Code Explanation](#3️⃣-🔍-code-explanation)  
-   - [📜 Importing Libraries](#📜-importing-libraries)  
-   - [🧹 Loading and Cleaning Data](#🧹-loading-and-cleaning-data)  
-   - [✅ Data Validation](#✅-data-validation)  
-   - [📊 Data Visualization](#📊-data-visualization)  
-4. [🎉 Wrapping Up](#4️⃣-🎉-wrapping-up)  
-5. [🔜 Next Steps](#🔜-whats-next-welcome-to-part-2)
-
+1. [🎯 Introduction](#1-introduction)  
+2. [📂 Exploring the Notebooks](#2-exploring-the-notebooks)  
+3. [🔍 Code Explanation](#3-code-explanation)  
+   - [📜 Importing Libraries](#importing-libraries)  
+   - [🧹 Loading and Cleaning Data](#loading-and-cleaning-data)  
+   - [✅ Data Validation](#data-validation)  
+   - [📊 Data Visualization](#data-visualization)  
+4. [🎉 Wrapping Up](#4-wrapping-up)  
+5. [🔜 Next Steps](#next-steps-welcome-to-part-2)
 ---
 
 ## 1️⃣ 🎯 Introduction
