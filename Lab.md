@@ -2,8 +2,6 @@
 
 ## 📌 Table of Contents
 
-## 📌 Table of Contents
-
 1. [🎯 Introduction](#1️⃣-🎯-introduction)
 2. [📂 Exploring the Notebooks](#2️⃣-📂-exploring-the-notebooks)
 3. [🔍 Code Explanation](#3️⃣-🔍-code-explanation)
@@ -16,8 +14,6 @@
      - [📦 Box Plot: Fare Distribution by Passenger Class](#📦-box-plot-fare-distribution-by-passenger-class)
 4. [🎉 Wrapping Up](#4️⃣-🎉-wrapping-up)
 5. [🔜 Next Steps](#5️⃣-🔜-next-steps)
-
----
 
 ---
 
