@@ -180,7 +180,7 @@ plt.show()
 
 # 🎉 Congratulations on Completing Part 1!
 
-## 🎯 What You've Accomplished
+## 4️⃣ 🎯 What You've Accomplished
 
 Woohoo! 🎉 You did it! You’ve successfully conquered **Part 1: Using a Local Computer** for data exploration and management. Along the way, you’ve built an impressive skill set, including:
 
@@ -193,7 +193,7 @@ You’ve laid the groundwork for working with real-world data, and now it’s ti
 
 ---
 
-## 🔜 What’s Next? Welcome to Part 2!
+## 5️⃣ 🔜 What’s Next? Welcome to Part 2!
 
 Get ready to **level up** your skills as we dive into **Part 2: Using High-Performance Computing (HPC)!** 🌟 In this next chapter, you will:
 
