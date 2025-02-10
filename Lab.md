@@ -2,18 +2,19 @@
 
 ## 📌 Table of Contents
 
-1. [🎯 Introduction](#1️⃣-🎯-introduction)
-2. [📂 Exploring the Notebooks](#2️⃣-📂-exploring-the-notebooks)
-3. [🔍 Code Explanation](#3️⃣-🔍-code-explanation)
-   - [📜 Importing Libraries](#📜-importing-libraries)
-   - [🧹 Loading and Cleaning Data](#🧹-loading-and-cleaning-data)
-   - [✅ Data Validation](#✅-data-validation)
-   - [📊 Data Visualization](#📊-data-visualization)
-     - [📊 Histogram: Age Distribution](#📊-histogram-age-distribution)
-     - [📉 Scatter Plot: Fare vs Age (Colored by Survival)](#📉-scatter-plot-fare-vs-age-colored-by-survival)
-     - [📦 Box Plot: Fare Distribution by Passenger Class](#📦-box-plot-fare-distribution-by-passenger-class)
-4. [🎉 Wrapping Up](#4️⃣-🎉-wrapping-up)
-5. [🔜 Next Steps](#5️⃣-🔜-next-steps)
+1. [🎯 Introduction](#1-introduction)
+2. [📂 Exploring the Notebooks](#2-exploring-the-notebooks)
+3. [🔍 Code Explanation](#3-code-explanation)
+   - [📜 Importing Libraries](#importing-libraries)
+   - [🧹 Loading and Cleaning Data](#loading-and-cleaning-data)
+   - [✅ Data Validation](#data-validation)
+   - [📊 Data Visualization](#data-visualization)
+     - [📊 Histogram: Age Distribution](#histogram-age-distribution)
+     - [📉 Scatter Plot: Fare vs Age (Colored by Survival)](#scatter-plot-fare-vs-age-colored-by-survival)
+     - [📦 Box Plot: Fare Distribution by Passenger Class](#box-plot-fare-distribution-by-passenger-class)
+4. [🎉 Wrapping Up](#4-wrapping-up)
+5. [🔜 Next Steps](#5-next-steps)
+
 
 ---
 
