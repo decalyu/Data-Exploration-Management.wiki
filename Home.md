@@ -2,15 +2,15 @@
 
 ## 📌 Table of Contents
 
-1. 🎯 Introduction  
-2. 📂 Exploring the Notebooks  
-3. 🔍 Code Explanation  
-   - 📜 Importing Libraries  
-   - 🧹 Loading and Cleaning Data  
-   - ✅ Data Validation  
-   - 📊 Data Visualization  
-4. 🎉 Conclusion  
-5. 🔜 Next Steps  
+1. [🎯 Introduction](#1️⃣-🎯-introduction)  
+2. [📂 Exploring the Notebooks](#2️⃣-📂-exploring-the-notebooks)  
+3. [🔍 Code Explanation](#3️⃣-🔍-code-explanation)  
+   - [📜 Importing Libraries](#📜-importing-libraries)  
+   - [🧹 Loading and Cleaning Data](#🧹-loading-and-cleaning-data)  
+   - [✅ Data Validation](#✅-data-validation)  
+   - [📊 Data Visualization](#📊-data-visualization)  
+4. [🎉 Wrapping Up](#4️⃣-🎉-wrapping-up)  
+5. [🔜 Next Steps](#🔜-whats-next-welcome-to-part-2)
 
 ---
 
