@@ -2,7 +2,7 @@
 
 ## 📌 Table of Contents
 
-1. [🎯 Introduction](#1-introduction)
+1. [🎯 Introduction](#introduction)
 2. [📂 Exploring the Notebooks](#2-exploring-the-notebooks)
 3. [🔍 Code Explanation](#3-code-explanation)
    - [📜 Importing Libraries](#importing-libraries)
