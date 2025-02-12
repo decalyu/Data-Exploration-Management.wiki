@@ -2,19 +2,16 @@
 
 ## 📌 Table of Contents
 
-1. [🎯 Introduction]
-2. [📂 Exploring the Notebooks]
-3. [🔍 Code Explanation]
-   - [📜 Importing Libraries]
-   - [🧹 Loading and Cleaning Data]
-   - [✅ Data Validation]
-   - [📊 Data Visualization]
-     - [📊 Histogram: Age Distribution]
-     - [📉 Scatter Plot: Fare vs Age (Colored by Survival)]
-     - [📦 Box Plot: Fare Distribution by Passenger Class]
-4. [🎉 Wrapping Up]
-5. [🔜 Next Steps]
-
+1. [🧠 Step 1: Introduction and Prerequisites](#step-1-introduction-and-prerequisites)
+2. [📦 Step 2: Importing and Explaining Required Libraries](#step-2-importing-and-explaining-required-libraries)
+3. [🛠️ Step 3: Constants and Initial Setup](#step-3-constants-and-initial-setup)
+4. [🗄️ Step 4: Setting Up the Data](#step-4-setting-up-the-data)
+5. [🔢 Step 5: Data Cleaning and Preprocessing](#step-5-data-cleaning-and-preprocessing)
+6. [📊 Step 6: Exploring and Understanding the Data](#step-6-exploring-and-understanding-the-data)
+7. [✅ Step 7: Data Validation](#step-7-data-validation)
+8. [📊 Step 8: Data Visualization](#step-8-data-visualization)
+9. [💾 Step 9: Saving Processed Data](#step-9-saving-processed-data)
+10. [🏁 Step 10: Wrapping Up and Next Steps](#step-10-wrapping-up-and-next-steps)
 
 ---
 
