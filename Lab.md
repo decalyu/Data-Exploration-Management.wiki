@@ -4,6 +4,15 @@
 
 ## 🚀 Introduction  
 
+Welcome to the **Data Exploration & Management Lab!** 🎉 This lab will guide you through understanding how to analyze datasets and generate insightful visualizations using **Python** and **Jupyter Notebook**. Don't worry if you're new to coding—we'll break everything down step by step! 😊
+
+By the end of this section, you will:
+✅ Know how to navigate Jupyter Notebook 🖥️  
+✅ Explore a real-world dataset 📊  
+✅ Create cool graphs and charts to uncover trends! 📉📈  
+
+Let's dive in! 🚀
+
 This tutorial will introduce two key concepts:  
 
 ### **1️⃣ Data Exploration**  
@@ -48,17 +57,53 @@ This guide will take you through the fundamentals of **Data Exploration & Manage
 
 ---
 
-## 1️⃣ 🎯 Introduction
+# 🔍 Step 1: Getting Started with Data Exploration  
 
-Welcome to the **Data Exploration & Management Lab!** 🎉 This lab will guide you through understanding how to analyze datasets and generate insightful visualizations using **Python** and **Jupyter Notebook**. Don't worry if you're new to coding—we'll break everything down step by step! 😊
+---
 
-By the end of this section, you will:
-✅ Know how to navigate Jupyter Notebook 🖥️  
-✅ Explore a real-world dataset 📊  
-✅ Create cool graphs and charts to uncover trends! 📉📈  
+## 🏗️ What Will We Be Doing?  
 
-Let's dive in! 🚀
+In this tutorial, we’ll walk through the process of **exploring and managing datasets** using Python and Jupyter Notebook. Our focus will be on **importing, cleaning, and visualizing** data—an essential foundation for data-driven decision-making and AI applications.  
 
+### 📌 Key Highlights of This Guide  
+
+📥 **Loading Data** – Import datasets from CSV, Excel, and databases.  
+🔎 **Exploratory Data Analysis (EDA)** – Summarize key insights and detect patterns.  
+🛠️ **Cleaning & Preprocessing** – Fix missing values, handle duplicates, and format data properly.  
+📊 **Data Visualization** – Create meaningful charts and graphs to represent data.  
+🐍 **Python & Pandas** – Leverage powerful libraries for efficient data handling.  
+
+---
+
+## ⚙️ Prerequisites  
+
+Forget about manually installing dependencies! A **pre-configured Docker container** will handle all the setup for you.
+
+To get started, follow the **[7-step setup guide in the GitHub repository](https://github.com/decalyu/Data-Exploration-Management)**. Once set up, you’ll have access to a **Jupyter Notebook** with all the necessary code snippets, allowing you to **run each section seamlessly without manual input**. 
+ 
+---
+
+## 🛠️ How This Works  
+
+This tutorial will introduce essential tools and techniques for effective data handling:  
+
+📂 **Pandas** – The go-to library for working with structured data.  
+📊 **Matplotlib & Seaborn** – Tools for creating visually appealing and informative charts.  
+🧹 **Data Cleaning Techniques** – Methods to identify and fix common dataset issues.  
+🔄 **Preprocessing Strategies** – Standardize, normalize, and format data for analysis.  
+
+---
+
+## 🚀 Running Your Jupyter Notebook  
+
+To launch your environment and begin working with datasets:  
+
+1️⃣ Open your terminal.  
+2️⃣ Execute the setup script:  
+
+```bash
+bash docker_image_setup.sh
+```
 ---
 
 ## 2️⃣ 📂 Exploring the Notebooks
