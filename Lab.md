@@ -193,6 +193,109 @@ IMAGE_FORMAT = "png"
 
 # Default figure size for visualizations
 FIGURE_SIZE = (8, 5)
+```
+---
+# 📂 Step 4: Setting Up the Data  
 
+---
 
+## 🛳️ Understanding the Titanic Dataset  
+
+The **Titanic dataset** is one of the most famous datasets in data science, commonly used for learning data exploration, feature engineering, and predictive modeling. It contains detailed information about passengers aboard the **RMS Titanic**, which tragically sank in 1912 after hitting an iceberg.  
+
+This dataset provides insights into **who survived and who didn’t**, allowing us to analyze patterns based on factors such as age, gender, ticket class, and fare.  
+
+### **📌 What’s Included in the Dataset?**  
+
+The dataset consists of **various passenger details**, grouped into three main categories:  
+
+#### 1️⃣ **Personal Information**  
+- `PassengerId` – A unique identifier for each passenger.  
+- `Name` – The full name of the passenger.  
+- `Sex` – The gender of the passenger (`male` or `female`).  
+- `Age` – The age of the passenger (some values are missing).  
+
+#### 2️⃣ **Travel Information**  
+- `Pclass` – Passenger class (`1st`, `2nd`, or `3rd`).  
+- `Ticket` – Ticket number.  
+- `Fare` – The price paid for the ticket.  
+- `Cabin` – The cabin number assigned (many missing values).  
+- `Embarked` – The port where the passenger boarded (`C = Cherbourg`, `Q = Queenstown`, `S = Southampton`).  
+
+#### 3️⃣ **Survival Information**  
+- `Survived` – Whether the passenger survived (`1 = Yes`, `0 = No`).  
+- `SibSp` – Number of siblings/spouses aboard the Titanic.  
+- `Parch` – Number of parents/children aboard.  
+
+---
+
+## 🌍 Data Source  
+
+The dataset is publicly available on **Kaggle**, a platform for data science research and competitions. You can download the dataset and explore more details here:  
+
+🔗 **Titanic Dataset on Kaggle:** [https://www.kaggle.com/competitions/titanic/data](https://www.kaggle.com/competitions/titanic/data)  
+
+---
+
+## 🛠️ Code Snippet: Loading the Dataset  
+
+To begin working with this dataset, we need to load it into a **Pandas DataFrame**, which allows for easy manipulation and analysis.  
+
+```python
+# Import necessary library
+import pandas as pd  
+
+# Load Titanic dataset
+df = pd.read_csv("titanic.csv")  
+
+# Display the first few rows
+df.head()
+```
+---
+# 🧹 Step 5: Data Cleaning and Preprocessing  
+
+---
+
+## 🛠️ Why Is Data Cleaning Important?  
+
+Raw datasets often contain **missing values, inconsistent formats, or unnecessary data**, which can affect analysis accuracy. Before proceeding, we need to **clean and preprocess** the dataset to ensure it’s structured and ready for exploration.  
+
+### **🔍 Key Cleaning Steps**  
+
+1️⃣ **Handling Missing Values**  
+   - Fill missing `Age` values using the **median age**.  
+   - Drop the `Cabin` column due to excessive missing values.  
+
+2️⃣ **Standardizing Data Formats**  
+   - Convert categorical variables (`Sex`, `Embarked`) into **numerical values**.  
+   - Ensure column names are **lowercase** and free from extra spaces.  
+
+3️⃣ **Scaling Numerical Features**  
+   - Normalize `Age` and `Fare` to maintain consistency in analysis.  
+
+---
+
+## 📝 Code Snippet: Preprocessing the Data  
+
+```python
+# Load the Titanic dataset
+df = pd.read_csv("titanic.csv")
+
+# Ensure column names are lowercase and stripped of extra spaces
+df.columns = df.columns.str.strip().str.lower()
+
+# Verify that required columns exist
+required_columns = ["age", "fare", "survived", "pclass"]
+missing_columns = [col for col in required_columns if col not in df.columns]
+
+if missing_columns:
+    print(f"Error: Missing columns in dataset: {missing_columns}")
+    exit()
+
+# ✅ Handle missing values using median imputation
+df.fillna({"age": df["age"].median(), "fare": df["fare"].median()}, inplace=True)
+
+# 🔄 Standardizing the "age" and "fare" columns
+scaler = StandardScaler()
+df[["age_scaled", "fare_scaled"]] = scaler.fit_transform(df[["age", "fare"]])
 
