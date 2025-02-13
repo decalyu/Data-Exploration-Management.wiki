@@ -47,7 +47,7 @@ This guide will take you through the fundamentals of **Data Exploration & Manage
  
 1. [🔍 Step 1: Getting Started with Data Exploration](#-step-1-getting-started-with-data-exploration)  
 2. [⚙️ Step 2: Setting Up the Essential Libraries](#-step-2-setting-up-the-essential-libraries)  
-3. [📂 Step 3: Defining Constants and Initial Setup](#step-3-defining-constants-and-initial-setup)
+3. [Step 3: Defining Constants and Initial Setup](#step-3-defining-constants-and-initial-setup)
 4. [🗄️ Step 4: Setting Up the Data](#-step-4-setting-up-the-data)  
 5. [🧹 Step 5: Data Cleaning and Preprocessing](#-step-5-data-cleaning-and-preprocessing)  
 6. [📊 Step 6: Exploring and Understanding the Data](#-step-6-exploring-and-understanding-the-data)  
