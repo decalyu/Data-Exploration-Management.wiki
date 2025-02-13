@@ -263,15 +263,15 @@ Raw datasets often contain **missing values, inconsistent formats, or unnecessar
 ### **🔍 Key Cleaning Steps**  
 
 1️⃣ **Handling Missing Values**  
-   - Fill missing `Age` values using the **median age**.  
+   - Fill missing `Age` and `Fare` values using the **median**.  
    - Drop the `Cabin` column due to excessive missing values.  
 
 2️⃣ **Standardizing Data Formats**  
    - Convert categorical variables (`Sex`, `Embarked`) into **numerical values**.  
    - Ensure column names are **lowercase** and free from extra spaces.  
 
-3️⃣ **Scaling Numerical Features**  
-   - Normalize `Age` and `Fare` to maintain consistency in analysis.  
+3️⃣ **Standardizing Numerical Features**  
+   - Standardize `Age` and `Fare` using **Z-score normalization** to maintain consistency in analysis.  
 
 ---
 
@@ -299,3 +299,4 @@ df.fillna({"age": df["age"].median(), "fare": df["fare"].median()}, inplace=True
 scaler = StandardScaler()
 df[["age_scaled", "fare_scaled"]] = scaler.fit_transform(df[["age", "fare"]])
 
+```
