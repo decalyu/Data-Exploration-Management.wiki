@@ -41,8 +41,7 @@ By mastering these techniques, you'll gain the skills to **analyze datasets**, *
 
 This guide will take you through the fundamentals of **Data Exploration & Management**, setting the stage for more advanced data science and AI applications. 🚀
 
-
-## 📌 Table of Contents
+---
 
 ## 📌 Table of Contents
  
